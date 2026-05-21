@@ -1,0 +1,18 @@
+body{
+    margin: 0;
+    background-color: aliceblue;
+}
+
+.header{
+    height: 50px;
+    display : flex;
+    justify-content: space-between ;
+}
+
+ul{
+  display: flex;
+  list-style-type: none;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
